@@ -1,0 +1,7 @@
+body{margin:20px;font-family:Arial;}
+.nav{background:#333;padding:10px;}
+.nav a{color:white;text-decoration:none;margin:10px;}
+h1{color:#333;margin:15px 0;}
+p{line-height:1.5;margin:10px 0;}
+ul,ol{margin-left:20px;}
+img{width:400px;border:1px solid #ddd;margin-top:10px;}
